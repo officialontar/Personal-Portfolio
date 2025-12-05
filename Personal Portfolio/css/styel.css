@@ -1,0 +1,24 @@
+.rounded-circle {
+    margin: 0 auto;
+}
+
+.feedback-section .rounded-circle {
+    width: 200px;
+    height: 200px;
+    margin:auto;
+}
+
+.client-section .rounded-circle {
+    width: 200px;
+    height: 200px;
+    margin:auto;
+}
+
+.about-section {
+    background: url(../images/slider-2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    position: relative;
+    align-items: center; !important
+}
